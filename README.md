@@ -1,9 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,65:161B22,100:1F3B66&height=190&text=Naveed%20Ahmed&fontSize=56&fontColor=E6EDF3&fontAlignY=40&desc=Full-stack%20engineer%20building%20AI%20products%20end%20to%20end&descSize=18&descAlignY=63" width="100%" alt="Naveed Ahmed, full-stack engineer building AI products end to end" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117%2C65:161B22%2C100:1F3B66&height=190&text=Naveed%20Ahmed&fontSize=56&fontColor=E6EDF3&fontAlignY=40&desc=Full-stack%20engineer%20building%20AI%20products%20end%20to%20end&descSize=18&descAlignY=63" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:FFFFFF,60:F6F8FA,100:DDF4FF&height=190&text=Naveed%20Ahmed&fontSize=56&fontColor=1F2328&fontAlignY=40&desc=Full-stack%20engineer%20building%20AI%20products%20end%20to%20end&descSize=18&descAlignY=63" alt="Naveed Ahmed, full-stack engineer building AI products end to end" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Full-stack+engineer+building+AI+products+end+to+end;Building+AI+shopping+agents+and+forecasting+models;Shipping+with+Next.js%2C+Python%2C+PyTorch+and+MCP;Building+AI+products+people+actually+use" alt="Full-stack engineer building AI products end to end. Building AI shopping agents and forecasting models." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=0969DA&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" alt="Building Kart, a trust layer for AI agents that spend money. Forecasting the S&P 500 with LatticeX." />
+  </picture>
 </p>
 
 <p align="center">
@@ -17,57 +23,63 @@
 
 I'm a full-stack engineer who builds AI products end to end, from the model and the API to the app people open every day. Most of my work sits where product meets applied AI: agents that act on someone's behalf, assistants that adapt to the person using them, and forecasting systems with honest evaluation.
 
-**Right now**
-
-- Building **Kart**, a trust layer for AI agents that spend money
-- Finishing **LatticeX**, my final-year research project on S&P 500 forecasting
-- Always up for a conversation about AI products, agentic commerce and applied ML: naveed.ahmed.swe@gmail.com
+- 🛒 Building **[Kart](https://github.com/Naveed-CoLab/Kart-App)**, a trust layer for AI agents that spend money
+- 📈 Finishing **[LatticeX](https://github.com/Naveed-CoLab/LatticeX)**, my final-year research project on S&P 500 forecasting
+- 💬 Always up for a conversation about AI products, agentic commerce and applied ML: [naveed.ahmed.swe@gmail.com](mailto:naveed.ahmed.swe@gmail.com)
 
 ## Featured work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%">
       <a href="https://github.com/Naveed-CoLab/Kart-App"><img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/Kart-App/HEAD/docs/images/banner.png" alt="Kart: the trust layer for AI agents that spend money" /></a>
+    </td>
+    <td width="50%">
       <h3><a href="https://github.com/Naveed-CoLab/Kart-App">Kart</a></h3>
-      <p>Lets any AI agent shop for you without handing it your wallet. Claude, ChatGPT, Cursor or any MCP client shops through Kart, your rules decide what gets paid, and PayPal moves the money. Built for the PayPal AI Hackathon 2026.</p>
+      <p>Lets any AI agent shop for you without handing it your wallet. Claude, ChatGPT, Cursor or any MCP client shops through Kart, your rules decide what gets paid, and PayPal moves the money.</p>
+      <p><sub>🏆 Built for the PayPal AI Hackathon 2026</sub></p>
       <img height="22" src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=E6EDF3" alt="Next.js" />
       <img height="22" src="https://img.shields.io/badge/PayPal-161B22?style=flat-square&logo=paypal&logoColor=E6EDF3" alt="PayPal" />
       <img height="22" src="https://img.shields.io/badge/Claude-161B22?style=flat-square&logo=claude&logoColor=E6EDF3" alt="Claude" />
       <img height="22" src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=modelcontextprotocol&logoColor=E6EDF3" alt="MCP" />
       <img height="22" src="https://img.shields.io/badge/Postgres-161B22?style=flat-square&logo=postgresql&logoColor=E6EDF3" alt="Postgres" />
       <br /><br />
-      <a href="https://kart-app-cmez.onrender.com"><b>Try the live demo →</b></a>
+      <a href="https://kart-app-cmez.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Kart-App"><b>Source</b></a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%">
       <a href="https://github.com/Naveed-CoLab/LatticeX">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naveed-CoLab/LatticeX/HEAD/docs/assets/screen_stock_dark.png" />
           <img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/LatticeX/HEAD/docs/assets/screen_stock_light.png" alt="The LatticeX stock page: market rank score, price ranges and the price chart" />
         </picture>
       </a>
+    </td>
+    <td width="50%">
       <h3><a href="https://github.com/Naveed-CoLab/LatticeX">LatticeX</a></h3>
-      <p>Ranks every S&P 500 stock against the market over the next 5, 20 and 60 trading days and forecasts how far each price could move. Walk-forward tested across 13 years, with a pre-registered 2025–26 holdout.</p>
+      <p>Ranks every S&P 500 stock against the market over the next 5, 20 and 60 trading days and forecasts how far each price could move.</p>
+      <p><sub>🧪 Walk-forward tested across 13 years, with a pre-registered 2025–26 holdout</sub></p>
       <img height="22" src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3" alt="Python" />
       <img height="22" src="https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=E6EDF3" alt="PyTorch" />
       <img height="22" src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=E6EDF3" alt="NumPy" />
       <img height="22" src="https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTE5LjM1IDEwLjA0QTcuNDkgNy40OSAwIDAgMCAxMiA0QzkuMTEgNCA2LjYgNS42NCA1LjM1IDguMDRBNS45OTQgNS45OTQgMCAwIDAgMCAxNGMwIDMuMzEgMi42OSA2IDYgNmgxM2MyLjc2IDAgNS0yLjI0IDUtNSAwLTIuNjQtMi4wNS00Ljc4LTQuNjUtNC45NnoiLz48L3N2Zz4%3D" alt="AWS" />
       <br /><br />
-      <a href="https://3-27-118-9.sslip.io/"><b>Open the live dashboard →</b></a>
+      <a href="https://3-27-118-9.sslip.io/"><b>Live dashboard</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/LatticeX"><b>Source</b></a>
     </td>
   </tr>
 </table>
 
 ### More projects
 
-| Project | What it does | Built with | Link |
-| --- | --- | --- | --- |
-| [TripSage](https://github.com/Naveed-CoLab/TripSageDeployed) | AI trip planner with database-level auditing: triggers, stored procedures and transactions | PostgreSQL, Express, React | |
-| [Slideshare Downloader](https://github.com/Naveed-CoLab/Slideshare-Downloader) | Free, no-signup tool for saving Slideshare decks | Web | [Live&nbsp;site](https://slidesdownloader.pro/) |
-| [Fraud Review Dashboard](https://github.com/Naveed-CoLab/Hackathon-Dashbaord-Fraud-Detection) | Merchant transaction review with risk scores | Next.js, shadcn/ui, Clerk | [Live&nbsp;site](https://hackathon-dashbaord-fraud-detection.vercel.app) |
-| [CareConnect](https://github.com/Naveed-CoLab/CareConnect-Health-Bot) | AI health assistant modelled on a doctor's consultation | Flutter, Gemini | |
-| [Algorithms Visualizer](https://github.com/Naveed-CoLab/algorithms-visualizer) | Step-through visualizations of classic algorithms | JavaScript | [Live&nbsp;site](https://daa-algorithm-visualizer.netlify.app/) |
-| [Wordle Unlimited](https://github.com/Naveed-CoLab/Wordle-Unlimited-Game) | Wordle with daily challenges and multilingual modes | HTML, JavaScript | |
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[TripSage](https://github.com/Naveed-CoLab/TripSageDeployed)** | AI trip planner with database-level auditing: triggers, stored procedures and transactions | PostgreSQL, Express, React |
+| **[Slideshare Downloader](https://github.com/Naveed-CoLab/Slideshare-Downloader)** · [live](https://slidesdownloader.pro/) | Free, no-signup tool for saving Slideshare decks | Web |
+| **[Fraud Review Dashboard](https://github.com/Naveed-CoLab/Hackathon-Dashbaord-Fraud-Detection)** · [live](https://hackathon-dashbaord-fraud-detection.vercel.app) | Merchant transaction review with risk scores | Next.js, shadcn/ui, Clerk |
+| **[CareConnect](https://github.com/Naveed-CoLab/CareConnect-Health-Bot)** | AI health assistant modelled on a doctor's consultation | Flutter, Gemini |
+| **[Algorithms Visualizer](https://github.com/Naveed-CoLab/algorithms-visualizer)** · [live](https://daa-algorithm-visualizer.netlify.app/) | Step-through visualizations of classic algorithms | JavaScript |
+| **[Wordle Unlimited](https://github.com/Naveed-CoLab/Wordle-Unlimited-Game)** | Wordle with daily challenges and multilingual modes | HTML, JavaScript |
 
 ## Stack
 
@@ -85,17 +97,15 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
   <img height="26" src="https://img.shields.io/badge/ElevenLabs-161B22?style=flat-square&logo=elevenlabs&logoColor=E6EDF3" alt="ElevenLabs" />
 </p>
 
-## GitHub activity
+## GitHub stats
 
 <p align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=Naveed-CoLab&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=58A6FF&icon_color=8B949E&text_color=E6EDF3&ring_color=58A6FF" alt="GitHub stats" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveed-CoLab&layout=compact&langs_count=8&hide=css,html,liquid,scss&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Naveed-CoLab&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Naveed-CoLab&bg_color=0D1117&color=8B949E&title_color=E6EDF3&line=58A6FF&point=E6EDF3&area=true&area_color=58A6FF&hide_border=true&custom_title=Contributions%20in%20the%20last%20month" alt="Contributions in the last month" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Naveed-CoLab&show_icons=true&include_all_commits=true&hide=prs%2Cissues&rank_icon=github&bg_color=0D1117&border_color=30363D&title_color=58A6FF&icon_color=8B949E&text_color=E6EDF3&ring_color=58A6FF" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Naveed-CoLab&show_icons=true&include_all_commits=true&hide=prs,issues&rank_icon=github&bg_color=FFFFFF&border_color=D1D9E0&title_color=0969DA&icon_color=59636E&text_color=1F2328&ring_color=0969DA" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveed-CoLab&layout=compact&langs_count=8&hide=css%2Chtml%2Cliquid%2Cscss&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=E6EDF3" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveed-CoLab&layout=compact&langs_count=8&hide=css,html,liquid,scss&bg_color=FFFFFF&border_color=D1D9E0&title_color=0969DA&text_color=1F2328" alt="Most used languages" />
+  </picture>
 </p>
