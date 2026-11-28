@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/naveed-ahmed-swe"><img height="28" src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzcwQTVGRCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-  <a href="https://x.com/NaveedAhmedSWE"><img height="28" src="https://img.shields.io/badge/X-161B22?style=flat-square&logo=x&logoColor=E6EDF3" alt="X" /></a>
-  <a href="mailto:naveed.ahmed.swe@gmail.com"><img height="28" src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=E6EDF3" alt="Email" /></a>
-  <a href="https://orcid.org/0009-0009-8283-9857"><img height="28" src="https://img.shields.io/badge/ORCID-161B22?style=flat-square&logo=orcid&logoColor=E6EDF3" alt="ORCID" /></a>
+  <a href="https://linkedin.com/in/naveed-ahmed-swe"><img height="20" src="assets/icons/linkedin.png" alt="LinkedIn" />&nbsp;LinkedIn</a> &nbsp;&nbsp;
+  <a href="https://x.com/NaveedAhmedSWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg" /><img height="20" src="assets/icons/x.svg" alt="X" /></picture>&nbsp;X</a> &nbsp;&nbsp;
+  <a href="mailto:naveed.ahmed.swe@gmail.com"><img height="20" src="assets/icons/gmail.png" alt="Email" />&nbsp;Email</a> &nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0009-8283-9857"><img height="20" src="assets/icons/orcid.svg" alt="ORCID" />&nbsp;ORCID</a>
 </p>
 
 ## About
@@ -40,11 +40,11 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
       <p>Lets any AI agent shop for you without handing it your wallet. Claude, ChatGPT, Cursor or any MCP client shops through Kart, your rules decide what gets paid, and PayPal moves the money.</p>
       <p><sub>🏆 Built for the PayPal AI Hackathon 2026</sub></p>
       <p>
-        <img height="18" src="https://cdn.simpleicons.org/nextdotjs/000000/FFFFFF" alt="Next.js" />&nbsp;Next.js &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/paypal/003087/009CDE" alt="PayPal" />&nbsp;PayPal &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/claude/D97757/D97757" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FFFFFF" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/postgresql/4169E1/6E93F0" alt="Postgres" />&nbsp;Postgres
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg" /><img height="20" src="assets/icons/nextjs.svg" alt="Next.js" /></picture>&nbsp;Next.js &nbsp;&nbsp;
+        <img height="20" src="assets/icons/paypal.svg" alt="PayPal" />&nbsp;PayPal &nbsp;&nbsp;
+        <img height="20" src="assets/icons/claude.svg" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
+        <img height="20" src="assets/icons/mcp.svg" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
+        <img height="20" src="assets/icons/postgresql.svg" alt="Postgres" />&nbsp;Postgres
       </p>
       <a href="https://kart-app-cmez.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Kart-App"><b>Source</b></a>
     </td>
@@ -57,16 +57,18 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
       <h3><a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI">Veil</a></h3>
       <p>Lets clinicians use cloud AI for paperwork without sending patient identity. Gemini Nano hides names, dates and places on the device, Gemini in the cloud writes the letter from placeholders, and the real details are put back locally.</p>
       <p><sub>🔒 Built for #BuildHybridAI 2026. On-device Gemini Nano cut identifiers left in the text from 53 to 2</sub></p>
-      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/firebase.png" alt="Firebase" title="Firebase" />&nbsp;
-      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/ai-logic.png" alt="Firebase AI Logic" title="Firebase AI Logic" />&nbsp;
-      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/firestore.png" alt="Cloud Firestore" title="Cloud Firestore" />&nbsp;
-      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/authentication.png" alt="Firebase Authentication" title="Firebase Authentication" />
       <p>
-        <img height="18" src="https://cdn.simpleicons.org/googlegemini/8E75B2/A98FD6" alt="Gemini Nano" />&nbsp;Gemini Nano &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/kotlin/7F52FF/A88BFF" alt="Kotlin" />&nbsp;Kotlin &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/jetpackcompose/4285F4/4285F4" alt="Jetpack Compose" />&nbsp;Jetpack Compose &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/javascript/F0DB4F/F7DF1E" alt="JavaScript" />&nbsp;JavaScript &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/vite/646CFF/8B90FF" alt="Vite" />&nbsp;Vite
+        <img height="20" src="assets/icons/firebase.svg" alt="Firebase" />&nbsp;Firebase &nbsp;&nbsp;
+        <img height="20" src="assets/icons/firebase-ai-logic.png" alt="Firebase AI Logic" />&nbsp;Firebase AI Logic &nbsp;&nbsp;
+        <img height="20" src="assets/icons/firestore.svg" alt="Cloud Firestore" />&nbsp;Cloud Firestore &nbsp;&nbsp;
+        <img height="20" src="assets/icons/firebase-auth.svg" alt="Firebase Authentication" />&nbsp;Firebase Authentication
+      </p>
+      <p>
+        <img height="20" src="assets/icons/gemini.svg" alt="Gemini Nano" />&nbsp;Gemini Nano &nbsp;&nbsp;
+        <img height="20" src="assets/icons/kotlin.svg" alt="Kotlin" />&nbsp;Kotlin &nbsp;&nbsp;
+        Jetpack Compose &nbsp;&nbsp;
+        <img height="20" src="assets/icons/javascript.svg" alt="JavaScript" />&nbsp;JavaScript &nbsp;&nbsp;
+        <img height="20" src="assets/icons/vite.svg" alt="Vite" />&nbsp;Vite
       </p>
       <a href="https://veil-hybrid-ai-f1256.web.app"><b>Live app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><b>Source</b></a>
     </td>
@@ -80,10 +82,10 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
       <p>Ranks every S&P 500 stock against the market over the next 5, 20 and 60 trading days and forecasts how far each price could move.</p>
       <p><sub>🧪 Walk-forward tested across 13 years, with a pre-registered 2025–26 holdout</sub></p>
       <p>
-        <img height="18" src="https://cdn.simpleicons.org/python/3776AB/FFD43B" alt="Python" />&nbsp;Python &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/pytorch/EE4C2C/EE4C2C" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
-        <img height="18" src="https://cdn.simpleicons.org/numpy/013243/4DABCF" alt="NumPy" />&nbsp;NumPy &nbsp;&nbsp;
-        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><img height="18" src="https://skillicons.dev/icons?i=aws&theme=light" alt="AWS" /></picture>&nbsp;AWS
+        <img height="20" src="assets/icons/python.svg" alt="Python" />&nbsp;Python &nbsp;&nbsp;
+        <img height="20" src="assets/icons/pytorch.svg" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
+        <img height="20" src="assets/icons/numpy.svg" alt="NumPy" />&nbsp;NumPy &nbsp;&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/powered-by-aws-dark.png" /><img height="20" src="assets/icons/powered-by-aws.png" alt="Powered by AWS" /></picture>
       </p>
       <a href="https://3-27-118-9.sslip.io/"><b>Live dashboard</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/LatticeX"><b>Source</b></a>
     </td>
@@ -108,15 +110,15 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
   <br /><br />
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=express,fastapi,postgres,supabase,firebase,redis,docker,aws,vercel,githubactions,git,figma&perline=12" alt="Express, FastAPI, PostgreSQL, Supabase, Firebase, Redis, Docker, AWS, Vercel, GitHub Actions, Git, Figma" /></a>
   <br /><br />
-    <img height="20" src="https://cdn.simpleicons.org/pytorch/EE4C2C/EE4C2C" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/langchain/1C3C3C/FFFFFF" alt="LangChain" />&nbsp;LangChain &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/claude/D97757/D97757" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/googlegemini/8E75B2/A98FD6" alt="Gemini" />&nbsp;Gemini
+    <img height="20" src="assets/icons/pytorch.svg" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/langchain-dark.svg" /><img height="20" src="assets/icons/langchain.svg" alt="LangChain" /></picture>&nbsp;LangChain &nbsp;&nbsp;
+    <img height="20" src="assets/icons/claude.svg" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
+    <img height="20" src="assets/icons/gemini.svg" alt="Gemini" />&nbsp;Gemini
     <br /><br />
-    <img height="20" src="https://cdn.simpleicons.org/firebase/DD2C00/FFCA28" alt="Firebase AI Logic" />&nbsp;Firebase AI Logic &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FFFFFF" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/meta/0467DF/0081FB" alt="RAG with FAISS" />&nbsp;RAG with FAISS &nbsp;&nbsp;
-    <img height="20" src="https://cdn.simpleicons.org/elevenlabs/000000/FFFFFF" alt="ElevenLabs" />&nbsp;ElevenLabs
+    <img height="20" src="assets/icons/firebase-ai-logic.png" alt="Firebase AI Logic" />&nbsp;Firebase AI Logic &nbsp;&nbsp;
+    <img height="20" src="assets/icons/mcp.svg" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
+    RAG with FAISS &nbsp;&nbsp;
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/elevenlabs-dark.svg" /><img height="20" src="assets/icons/elevenlabs.svg" alt="ElevenLabs" /></picture>&nbsp;ElevenLabs
 </p>
 
 ## GitHub stats
