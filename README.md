@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/naveed-ahmed-swe/"><img height="20" src="assets/icons/linkedin.png" alt="LinkedIn" title="LinkedIn" /></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/NaveedAhmedSWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg" /><img height="20" src="assets/icons/x.svg" alt="X" title="X" /></picture></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/naveedahmeddev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg" /><img height="20" src="assets/icons/x.svg" alt="X" title="X" /></picture></a> &nbsp;&nbsp;&nbsp;
   <a href="mailto:naveed.ahmed.swe@gmail.com"><img height="20" src="assets/icons/gmail.png" alt="Email" title="Email" /></a> &nbsp;&nbsp;&nbsp;
   <a href="https://orcid.org/0009-0009-8283-9857"><img height="20" src="assets/icons/orcid.svg" alt="ORCID" title="ORCID" /></a>
 </p>
