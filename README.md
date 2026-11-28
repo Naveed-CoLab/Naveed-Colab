@@ -33,24 +33,25 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Naveed-CoLab/Kart-App"><img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/Kart-App/HEAD/docs/images/banner.png" alt="Kart: the trust layer for AI agents that spend money" /></a>
+      <a href="https://github.com/Naveed-CoLab/Kart-App"><img width="100%" src="assets/kart.png" alt="Kart: the trust layer for AI agents that spend money" /></a>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/Naveed-CoLab/Kart-App">Kart</a></h3>
       <p>Lets any AI agent shop for you without handing it your wallet. Claude, ChatGPT, Cursor or any MCP client shops through Kart, your rules decide what gets paid, and PayPal moves the money.</p>
       <p><sub>🏆 Built for the PayPal AI Hackathon 2026</sub></p>
-      <img height="22" src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=E6EDF3" alt="Next.js" />
-      <img height="22" src="https://img.shields.io/badge/PayPal-161B22?style=flat-square&logo=paypal&logoColor=E6EDF3" alt="PayPal" />
-      <img height="22" src="https://img.shields.io/badge/Claude-161B22?style=flat-square&logo=claude&logoColor=E6EDF3" alt="Claude" />
-      <img height="22" src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=modelcontextprotocol&logoColor=E6EDF3" alt="MCP" />
-      <img height="22" src="https://img.shields.io/badge/Postgres-161B22?style=flat-square&logo=postgresql&logoColor=E6EDF3" alt="Postgres" />
-      <br /><br />
+      <p>
+        <img height="18" src="https://cdn.simpleicons.org/nextdotjs/000000/FFFFFF" alt="Next.js" />&nbsp;Next.js &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/paypal/003087/009CDE" alt="PayPal" />&nbsp;PayPal &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/claude/D97757/D97757" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FFFFFF" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/postgresql/4169E1/6E93F0" alt="Postgres" />&nbsp;Postgres
+      </p>
       <a href="https://kart-app-cmez.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Kart-App"><b>Source</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/veil-banner.png" alt="Veil: cloud AI for clinical paperwork. Patient identity stays on the device." /></a>
+      <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><img width="100%" src="assets/veil.png" alt="Veil: cloud AI for clinical paperwork. Patient identity stays on the device." /></a>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI">Veil</a></h3>
@@ -60,34 +61,30 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
       <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/ai-logic.png" alt="Firebase AI Logic" title="Firebase AI Logic" />&nbsp;
       <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/firestore.png" alt="Cloud Firestore" title="Cloud Firestore" />&nbsp;
       <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/authentication.png" alt="Firebase Authentication" title="Firebase Authentication" />
-      <br />
-      <img height="22" src="https://img.shields.io/badge/Gemini_Nano-161B22?style=flat-square&logo=googlegemini&logoColor=E6EDF3" alt="Gemini Nano" />
-      <img height="22" src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E6EDF3" alt="Kotlin" />
-      <img height="22" src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=E6EDF3" alt="Jetpack Compose" />
-      <img height="22" src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=E6EDF3" alt="JavaScript" />
-      <img height="22" src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=E6EDF3" alt="Vite" />
-      <br /><br />
+      <p>
+        <img height="18" src="https://cdn.simpleicons.org/googlegemini/8E75B2/A98FD6" alt="Gemini Nano" />&nbsp;Gemini Nano &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/kotlin/7F52FF/A88BFF" alt="Kotlin" />&nbsp;Kotlin &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/jetpackcompose/4285F4/4285F4" alt="Jetpack Compose" />&nbsp;Jetpack Compose &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/javascript/F0DB4F/F7DF1E" alt="JavaScript" />&nbsp;JavaScript &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/vite/646CFF/8B90FF" alt="Vite" />&nbsp;Vite
+      </p>
       <a href="https://veil-hybrid-ai-f1256.web.app"><b>Live app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><b>Source</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Naveed-CoLab/LatticeX">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naveed-CoLab/LatticeX/HEAD/docs/assets/screen_stock_dark.png" />
-          <img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/LatticeX/HEAD/docs/assets/screen_stock_light.png" alt="The LatticeX stock page: market rank score, price ranges and the price chart" />
-        </picture>
-      </a>
+      <a href="https://github.com/Naveed-CoLab/LatticeX"><img width="100%" src="assets/latticex_1.png" alt="LatticeX: where every S&P 500 stock ranks, and how far its price could move" /></a>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/Naveed-CoLab/LatticeX">LatticeX</a></h3>
       <p>Ranks every S&P 500 stock against the market over the next 5, 20 and 60 trading days and forecasts how far each price could move.</p>
       <p><sub>🧪 Walk-forward tested across 13 years, with a pre-registered 2025–26 holdout</sub></p>
-      <img height="22" src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3" alt="Python" />
-      <img height="22" src="https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=E6EDF3" alt="PyTorch" />
-      <img height="22" src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=E6EDF3" alt="NumPy" />
-      <img height="22" src="https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTE5LjM1IDEwLjA0QTcuNDkgNy40OSAwIDAgMCAxMiA0QzkuMTEgNCA2LjYgNS42NCA1LjM1IDguMDRBNS45OTQgNS45OTQgMCAwIDAgMCAxNGMwIDMuMzEgMi42OSA2IDYgNmgxM2MyLjc2IDAgNS0yLjI0IDUtNSAwLTIuNjQtMi4wNS00Ljc4LTQuNjUtNC45NnoiLz48L3N2Zz4%3D" alt="AWS" />
-      <br /><br />
+      <p>
+        <img height="18" src="https://cdn.simpleicons.org/python/3776AB/FFD43B" alt="Python" />&nbsp;Python &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/pytorch/EE4C2C/EE4C2C" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
+        <img height="18" src="https://cdn.simpleicons.org/numpy/013243/4DABCF" alt="NumPy" />&nbsp;NumPy &nbsp;&nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><img height="18" src="https://skillicons.dev/icons?i=aws&theme=light" alt="AWS" /></picture>&nbsp;AWS
+      </p>
       <a href="https://3-27-118-9.sslip.io/"><b>Live dashboard</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/LatticeX"><b>Source</b></a>
     </td>
   </tr>
@@ -111,14 +108,15 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
   <br /><br />
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=express,fastapi,postgres,supabase,firebase,redis,docker,aws,vercel,githubactions,git,figma&perline=12" alt="Express, FastAPI, PostgreSQL, Supabase, Firebase, Redis, Docker, AWS, Vercel, GitHub Actions, Git, Figma" /></a>
   <br /><br />
-  <img height="26" src="https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=E6EDF3" alt="PyTorch" />
-  <img height="26" src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=E6EDF3" alt="LangChain" />
-  <img height="26" src="https://img.shields.io/badge/Claude-161B22?style=flat-square&logo=claude&logoColor=E6EDF3" alt="Claude" />
-  <img height="26" src="https://img.shields.io/badge/Gemini-161B22?style=flat-square&logo=googlegemini&logoColor=E6EDF3" alt="Gemini" />
-  <img height="26" src="https://img.shields.io/badge/Firebase_AI_Logic-161B22?style=flat-square&logo=firebase&logoColor=E6EDF3" alt="Firebase AI Logic" />
-  <img height="26" src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=modelcontextprotocol&logoColor=E6EDF3" alt="MCP" />
-  <img height="26" src="https://img.shields.io/badge/RAG_with_FAISS-161B22?style=flat-square&logo=meta&logoColor=E6EDF3" alt="RAG with FAISS" />
-  <img height="26" src="https://img.shields.io/badge/ElevenLabs-161B22?style=flat-square&logo=elevenlabs&logoColor=E6EDF3" alt="ElevenLabs" />
+    <img height="20" src="https://cdn.simpleicons.org/pytorch/EE4C2C/EE4C2C" alt="PyTorch" />&nbsp;PyTorch &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/langchain/1C3C3C/FFFFFF" alt="LangChain" />&nbsp;LangChain &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/claude/D97757/D97757" alt="Claude" />&nbsp;Claude &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/googlegemini/8E75B2/A98FD6" alt="Gemini" />&nbsp;Gemini
+    <br /><br />
+    <img height="20" src="https://cdn.simpleicons.org/firebase/DD2C00/FFCA28" alt="Firebase AI Logic" />&nbsp;Firebase AI Logic &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/modelcontextprotocol/000000/FFFFFF" alt="MCP" />&nbsp;MCP &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/meta/0467DF/0081FB" alt="RAG with FAISS" />&nbsp;RAG with FAISS &nbsp;&nbsp;
+    <img height="20" src="https://cdn.simpleicons.org/elevenlabs/000000/FFFFFF" alt="ElevenLabs" />&nbsp;ElevenLabs
 </p>
 
 ## GitHub stats
