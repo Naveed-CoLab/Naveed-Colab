@@ -7,8 +7,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=0969DA&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" alt="Building Kart, a trust layer for AI agents that spend money. Forecasting the S&P 500 with LatticeX." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Keeping+patient+identity+on+the+device+with+Veil;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=0969DA&center=true&vCenter=true&width=640&lines=Building+Kart%2C+a+trust+layer+for+AI+agents+that+spend+money;Keeping+patient+identity+on+the+device+with+Veil;Forecasting+the+S%26P+500+with+LatticeX;Next.js+%C2%B7+Python+%C2%B7+PyTorch+%C2%B7+MCP" alt="Building Kart, a trust layer for AI agents that spend money. Forecasting the S&P 500 with LatticeX." />
   </picture>
 </p>
 
@@ -24,6 +24,7 @@
 I'm a full-stack engineer who builds AI products end to end, from the model and the API to the app people open every day. Most of my work sits where product meets applied AI: agents that act on someone's behalf, assistants that adapt to the person using them, and forecasting systems with honest evaluation.
 
 - 🛒 Building **[Kart](https://github.com/Naveed-CoLab/Kart-App)**, a trust layer for AI agents that spend money
+- 🩺 Shipped **[Veil](https://github.com/Naveed-CoLab/Veil-Hybrid-AI)**, private AI paperwork for clinicians, for #BuildHybridAI 2026
 - 📈 Finishing **[LatticeX](https://github.com/Naveed-CoLab/LatticeX)**, my final-year research project on S&P 500 forecasting
 - 💬 Always up for a conversation about AI products, agentic commerce and applied ML: [naveed.ahmed.swe@gmail.com](mailto:naveed.ahmed.swe@gmail.com)
 
@@ -45,6 +46,28 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
       <img height="22" src="https://img.shields.io/badge/Postgres-161B22?style=flat-square&logo=postgresql&logoColor=E6EDF3" alt="Postgres" />
       <br /><br />
       <a href="https://kart-app-cmez.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Kart-App"><b>Source</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><img width="100%" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/veil-banner.png" alt="Veil: cloud AI for clinical paperwork. Patient identity stays on the device." /></a>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI">Veil</a></h3>
+      <p>Lets clinicians use cloud AI for paperwork without sending patient identity. Gemini Nano hides names, dates and places on the device, Gemini in the cloud writes the letter from placeholders, and the real details are put back locally.</p>
+      <p><sub>🔒 Built for #BuildHybridAI 2026. On-device Gemini Nano cut identifiers left in the text from 53 to 2</sub></p>
+      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/firebase.png" alt="Firebase" title="Firebase" />&nbsp;
+      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/ai-logic.png" alt="Firebase AI Logic" title="Firebase AI Logic" />&nbsp;
+      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/firestore.png" alt="Cloud Firestore" title="Cloud Firestore" />&nbsp;
+      <img height="34" src="https://raw.githubusercontent.com/Naveed-CoLab/Veil-Hybrid-AI/HEAD/docs/logos/authentication.png" alt="Firebase Authentication" title="Firebase Authentication" />
+      <br />
+      <img height="22" src="https://img.shields.io/badge/Gemini_Nano-161B22?style=flat-square&logo=googlegemini&logoColor=E6EDF3" alt="Gemini Nano" />
+      <img height="22" src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E6EDF3" alt="Kotlin" />
+      <img height="22" src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=E6EDF3" alt="Jetpack Compose" />
+      <img height="22" src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=E6EDF3" alt="JavaScript" />
+      <img height="22" src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=E6EDF3" alt="Vite" />
+      <br /><br />
+      <a href="https://veil-hybrid-ai-f1256.web.app"><b>Live app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Naveed-CoLab/Veil-Hybrid-AI"><b>Source</b></a>
     </td>
   </tr>
   <tr>
@@ -84,14 +107,15 @@ I'm a full-stack engineer who builds AI products end to end, from the model and 
 ## Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,tailwind,nodejs,express,fastapi,flutter&perline=11" alt="TypeScript, JavaScript, Python, Dart, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Flutter" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,dart,kotlin,react,nextjs,tailwind,vite,flutter,nodejs&perline=11" alt="TypeScript, JavaScript, Python, Dart, Kotlin, React, Next.js, Tailwind CSS, Vite, Flutter, Node.js" /></a>
   <br /><br />
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,redis,docker,aws,vercel,githubactions,git,figma&perline=10" alt="PostgreSQL, Supabase, Firebase, Redis, Docker, AWS, Vercel, GitHub Actions, Git, Figma" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=express,fastapi,postgres,supabase,firebase,redis,docker,aws,vercel,githubactions,git,figma&perline=12" alt="Express, FastAPI, PostgreSQL, Supabase, Firebase, Redis, Docker, AWS, Vercel, GitHub Actions, Git, Figma" /></a>
   <br /><br />
   <img height="26" src="https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=E6EDF3" alt="PyTorch" />
   <img height="26" src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=E6EDF3" alt="LangChain" />
   <img height="26" src="https://img.shields.io/badge/Claude-161B22?style=flat-square&logo=claude&logoColor=E6EDF3" alt="Claude" />
   <img height="26" src="https://img.shields.io/badge/Gemini-161B22?style=flat-square&logo=googlegemini&logoColor=E6EDF3" alt="Gemini" />
+  <img height="26" src="https://img.shields.io/badge/Firebase_AI_Logic-161B22?style=flat-square&logo=firebase&logoColor=E6EDF3" alt="Firebase AI Logic" />
   <img height="26" src="https://img.shields.io/badge/MCP-161B22?style=flat-square&logo=modelcontextprotocol&logoColor=E6EDF3" alt="MCP" />
   <img height="26" src="https://img.shields.io/badge/RAG_with_FAISS-161B22?style=flat-square&logo=meta&logoColor=E6EDF3" alt="RAG with FAISS" />
   <img height="26" src="https://img.shields.io/badge/ElevenLabs-161B22?style=flat-square&logo=elevenlabs&logoColor=E6EDF3" alt="ElevenLabs" />
